@@ -1,0 +1,501 @@
+order_id,customer_name,product_name,quantity,status,order_date,city
+1001,Rahim,laptop,1,shipped,2026-06-03,Dhaka
+1002,Karim,mouse,2,delivered,2026-06-04,Sylhet
+1003,Salma,monitor,1,processing,2026-06-05,Gazipur
+1004,Rony,usb cable,2,shipped,2026-10-28,Rangpur
+1005,Farhana,earbuds,1,processing,2026-10-05,Chattogram
+1006,Karim,table fan,5,delivered,2026-07-10,Sylhet
+1007,Shakil,water bottle,2,processing,2026-06-17,Rangpur
+1008,Fahim,backpack,2,processing,2026-08-04,Gazipur
+1009,Shakil,hdmi cable,3,delivered,2026-11-22,Gazipur
+1010,Imran,table fan,5,pending,2026-08-27,Chattogram
+1011,Hasan,notebook,1,shipped,2026-06-01,Khulna
+1012,Sharmin,rice cooker,1,shipped,2026-06-28,Khulna
+1013,Sumaiya,webcam,2,delivered,2026-07-10,Barishal
+1014,Mitu,table fan,2,returned,2026-10-14,Dhaka
+1015,Rafi,headphones,2,delivered,2026-06-29,Barishal
+1016,Jannat,lunch box,1,delivered,2026-08-01,Cumilla
+1017,Salma,phone case,3,shipped,2026-06-18,Gazipur
+1018,Tanvir,office chair,1,pending,2026-09-30,Gazipur
+1019,Imran,keyboard,2,processing,2026-09-17,Rajshahi
+1020,Sharmin,cable organizer,3,pending,2026-07-22,Khulna
+1021,Shakil,smartwatch,3,shipped,2026-09-21,Gazipur
+1022,Nusrat,power bank,1,delivered,2026-06-17,Barishal
+1023,Rima,usb hub,2,delivered,2026-10-29,Rajshahi
+1024,Salma,hdmi cable,3,pending,2026-06-16,Rajshahi
+1025,Ritu,led bulb,1,delivered,2026-06-19,Gazipur
+1026,Imran,stapler,3,shipped,2026-07-25,Gazipur
+1027,Rony,laptop,2,processing,2026-09-30,Rajshahi
+1028,Arif,water bottle,5,shipped,2026-07-19,Chattogram
+1029,Shakil,whiteboard,2,shipped,2026-09-17,Rangpur
+1030,Kamal,sim tray,3,delivered,2026-11-20,Chattogram
+1031,Tania,paper ream a4,3,delivered,2026-06-28,Rajshahi
+1032,Sabbir,external hdd,2,shipped,2026-07-06,Rangpur
+1033,Imran,smartphone,2,delivered,2026-06-20,Mymensingh
+1034,Kamal,lunch box,5,processing,2026-06-26,Dhaka
+1035,Nayeem,keyboard cover,5,delivered,2026-06-24,Rajshahi
+1036,Hasan,keyboard,2,shipped,2026-07-25,Rangpur
+1037,Mitu,paper ream a4,2,delivered,2026-09-08,Khulna
+1038,Masud,floppy disk,2,delivered,2026-09-17,Gazipur
+1039,Anika,tablet,2,delivered,2026-07-19,Khulna
+1040,Karim,electric kettle,2,cancelled,2026-10-17,Dhaka
+1041,Rafi,ssd 512gb,1,delivered,2026-10-28,Mymensingh
+1042,Zahid,rice cooker,5,processing,2026-07-11,Dhaka
+1043,Salma,rice cooker,5,delivered,2026-06-18,Cumilla
+1044,Shakil,led bulb,5,delivered,2026-09-12,Chattogram
+1045,Farhana,screen protector,2,processing,2026-06-11,Cumilla
+1046,Hasan,phone case,3,processing,2026-10-23,Gazipur
+1047,Zahid,laptop stand,1,delivered,2026-11-19,Barishal
+1048,Imran,stapler,2,delivered,2026-11-19,Khulna
+1049,Rafi,sim tray,5,delivered,2026-06-03,Mymensingh
+1050,Rima,laptop bag,1,delivered,2026-10-16,Rajshahi
+1051,Imran,rice cooker,1,delivered,2026-06-18,Rajshahi
+1052,Jannat,earbuds,1,shipped,2026-10-18,Khulna
+1053,Masud,laptop bag,3,processing,2026-06-03,Gazipur
+1054,Zahid,bluetooth speaker,3,delivered,2026-07-05,Khulna
+1055,Ritu,printer,1,cancelled,2026-10-20,Sylhet
+1056,Jannat,sd card 64gb,2,delivered,2026-08-27,Rajshahi
+1057,Lamia,hair dryer,5,delivered,2026-10-08,Mymensingh
+1058,Ritu,usb cable,5,delivered,2026-06-24,Rangpur
+1059,Karim,sd card 64gb,1,delivered,2026-07-04,Khulna
+1060,Rony,keyboard,2,processing,2026-11-28,Rangpur
+1061,Rahim,file folder,1,delivered,2026-11-24,Sylhet
+1062,Karim,cable organizer,5,shipped,2026-10-28,Gazipur
+1063,Hasan,iron,1,delivered,2026-08-18,Barishal
+1064,Kamal,water bottle,1,shipped,2026-07-24,Rajshahi
+1065,Nusrat,tablet,1,returned,2026-10-22,Rangpur
+1066,Rony,laptop bag,1,delivered,2026-07-12,Sylhet
+1067,Rahim,blender,1,cancelled,2026-08-25,Rangpur
+1068,Shakil,lunch box,5,cancelled,2026-08-03,Khulna
+1069,Masud,keyboard,3,delivered,2026-09-06,Dhaka
+1070,Farhana,extension cord,1,shipped,2026-08-29,Khulna
+1071,Masud,charger,5,delivered,2026-07-28,Dhaka
+1072,Sabbir,tablet,2,delivered,2026-08-11,Chattogram
+1073,Imran,office chair,1,pending,2026-10-09,Rangpur
+1074,Tithi,hair dryer,2,delivered,2026-06-08,Chattogram
+1075,Mitu,usb cable,2,delivered,2026-06-10,Chattogram
+1076,Hasan,headphones,1,cancelled,2026-08-20,Rangpur
+1077,Sumaiya,headphones,1,shipped,2026-10-26,Rajshahi
+1078,Karim,usb cable,3,shipped,2026-06-01,Gazipur
+1079,Nayeem,lunch box,3,cancelled,2026-11-19,Rajshahi
+1080,Hasan,earbuds,1,pending,2026-08-24,Cumilla
+1081,Shakil,laptop stand,5,delivered,2026-08-16,Gazipur
+1082,Shakil,bluetooth speaker,2,delivered,2026-09-12,Khulna
+1083,Tanvir,file folder,1,shipped,2026-11-18,Rangpur
+1084,Rony,hair dryer,1,processing,2026-10-24,Khulna
+1085,Nayeem,smartwatch,5,delivered,2026-08-17,Khulna
+1086,Hasan,electric kettle,5,processing,2026-11-03,Barishal
+1087,Mim,sim tray,2,pending,2026-07-25,Gazipur
+1088,Masud,extension cord,5,cancelled,2026-07-14,Chattogram
+1089,Sumaiya,notebook,3,pending,2026-11-06,Barishal
+1090,Tithi,phone case,5,delivered,2026-11-20,Khulna
+1091,Masud,ball pen,1,delivered,2026-06-07,Dhaka
+1092,Arif,stapler,2,returned,2026-06-19,Mymensingh
+1093,Ritu,blender,3,processing,2026-07-20,Rangpur
+1094,Tania,selfie stick,1,delivered,2026-11-15,Dhaka
+1095,Kamal,table fan,5,delivered,2026-09-17,Rajshahi
+1096,Masud,smartphone,3,processing,2026-09-27,Dhaka
+1097,Farhana,file folder,5,delivered,2026-09-25,Sylhet
+1098,Mim,lunch box,3,processing,2026-10-22,Cumilla
+1099,Sharmin,laptop stand,2,processing,2026-10-08,Rangpur
+1100,Mim,file folder,1,cancelled,2026-09-30,Mymensingh
+1101,Sharmin,usb cable,1,pending,2026-08-10,Gazipur
+1102,Lamia,selfie stick,1,delivered,2026-09-21,Chattogram
+1103,Jannat,mouse,1,delivered,2026-08-25,Barishal
+1104,Salma,cable organizer,1,delivered,2026-07-30,Rangpur
+1105,Tanvir,monitor,3,delivered,2026-06-17,Rangpur
+1106,Rafi,blender,2,shipped,2026-09-15,Dhaka
+1107,Tithi,electric kettle,2,shipped,2026-10-28,Dhaka
+1108,Rima,table fan,2,shipped,2026-06-02,Barishal
+1109,Sharmin,bluetooth speaker,2,shipped,2026-10-16,Gazipur
+1110,Fahim,lunch box,1,shipped,2026-07-27,Khulna
+1111,Arif,marker set,1,shipped,2026-08-26,Rangpur
+1112,Mitu,mouse pad,5,shipped,2026-07-03,Cumilla
+1113,Rahim,cable organizer,2,processing,2026-10-23,Dhaka
+1114,Lamia,phone case,2,delivered,2026-09-27,Sylhet
+1115,Imran,paper ream a4,2,delivered,2026-07-25,Mymensingh
+1116,Rafi,laptop stand,5,shipped,2026-08-11,Rangpur
+1117,Tithi,usb cable,1,shipped,2026-06-05,Gazipur
+1118,Shuvo,paper ream a4,1,pending,2026-06-18,Dhaka
+1119,Rahim,table fan,1,delivered,2026-06-06,Cumilla
+1120,Farhana,iron,1,shipped,2026-11-19,Chattogram
+1121,Sabbir,screen protector,2,pending,2026-08-05,Barishal
+1122,Fahim,keyboard,2,cancelled,2026-06-30,Sylhet
+1123,Nusrat,bluetooth speaker,2,delivered,2026-08-19,Cumilla
+1124,Zahid,hair dryer,2,shipped,2026-07-21,Chattogram
+1125,Anika,standing desk,5,pending,2026-08-02,Chattogram
+1126,Sharmin,monitor,1,pending,2026-11-01,Chattogram
+1127,Rima,water bottle,5,delivered,2026-08-28,Gazipur
+1128,Shakil,marker set,1,delivered,2026-10-08,Barishal
+1129,Kamal,hdmi cable,2,shipped,2026-06-28,Rangpur
+1130,Lamia,earbuds,5,shipped,2026-07-10,Rangpur
+1131,Rony,smartphone,2,pending,2026-08-09,Cumilla
+1132,Zahid,lunch box,2,returned,2026-10-02,Mymensingh
+1133,Tithi,marker set,3,processing,2026-08-08,Barishal
+1134,Tithi,stapler,1,delivered,2026-09-24,Rajshahi
+1135,Mim,table fan,2,processing,2026-11-19,Rangpur
+1136,Rahim,pen drive 32gb,2,delivered,2026-07-17,Mymensingh
+1137,Shuvo,electric kettle,5,delivered,2026-08-27,Khulna
+1138,Anika,headphones,1,processing,2026-06-03,Gazipur
+1139,Salma,external hdd,1,cancelled,2026-09-13,Mymensingh
+1140,Sharmin,file folder,1,pending,2026-09-30,Mymensingh
+1141,Masud,power bank,1,delivered,2026-08-15,Rajshahi
+1142,Anika,smartwatch,1,delivered,2026-11-17,Cumilla
+1143,Arif,floppy disk,2,processing,2026-08-28,Rangpur
+1144,Nayeem,ssd 512gb,1,shipped,2026-11-27,Mymensingh
+1145,Jannat,sd card 64gb,1,delivered,2026-07-01,Rajshahi
+1146,Nusrat,laptop stand,3,processing,2026-11-24,Sylhet
+1147,Sabbir,external hdd,3,shipped,2026-08-10,Cumilla
+1148,Sumaiya,table fan,2,delivered,2026-06-26,Rajshahi
+1149,Farhana,notebook,1,delivered,2026-08-17,Dhaka
+1150,Nayeem,mouse,1,delivered,2026-06-12,Dhaka
+1151,Jannat,file folder,3,delivered,2026-11-11,Mymensingh
+1152,Kamal,whiteboard,1,processing,2026-08-12,Mymensingh
+1153,Mim,extension cord,1,delivered,2026-06-14,Khulna
+1154,Nusrat,extension cord,5,delivered,2026-09-11,Mymensingh
+1155,Rima,led bulb,3,pending,2026-06-14,Sylhet
+1156,Masud,iron,2,delivered,2026-06-22,Rajshahi
+1157,Nayeem,printer,5,shipped,2026-11-03,Cumilla
+1158,Fahim,water bottle,1,returned,2026-10-12,Rangpur
+1159,Zahid,power bank,2,delivered,2026-10-29,Rangpur
+1160,Rima,bluetooth speaker,2,delivered,2026-11-04,Chattogram
+1161,Sabbir,table fan,3,delivered,2026-08-07,Chattogram
+1162,Farhana,keyboard,1,processing,2026-06-20,Sylhet
+1163,Hasan,hdmi cable,2,pending,2026-10-31,Mymensingh
+1164,Karim,notebook,1,delivered,2026-11-28,Khulna
+1165,Kamal,monitor,2,delivered,2026-11-23,Rajshahi
+1166,Masud,usb cable,5,pending,2026-10-29,Rajshahi
+1167,Nusrat,marker set,2,delivered,2026-11-13,Sylhet
+1168,Tithi,sd card 64gb,1,delivered,2026-06-16,Sylhet
+1169,Jannat,water bottle,2,cancelled,2026-10-24,Khulna
+1170,Nusrat,power bank,2,pending,2026-08-17,Rangpur
+1171,Sumaiya,sd card 64gb,2,shipped,2026-09-21,Chattogram
+1172,Karim,headphones,2,cancelled,2026-08-22,Cumilla
+1173,Rahim,usb cable,1,delivered,2026-11-20,Cumilla
+1174,Rahim,standing desk,5,pending,2026-08-08,Cumilla
+1175,Sharmin,desktop pc,5,delivered,2026-09-29,Gazipur
+1176,Mim,keyboard cover,1,delivered,2026-10-28,Rangpur
+1177,Tithi,webcam,2,delivered,2026-09-29,Barishal
+1178,Rafi,blender,1,pending,2026-06-27,Sylhet
+1179,Hasan,pen drive 32gb,3,shipped,2026-08-13,Rangpur
+1180,Sharmin,charger,2,delivered,2026-09-25,Chattogram
+1181,Imran,laptop stand,1,delivered,2026-09-12,Gazipur
+1182,Rahim,charger,3,processing,2026-09-27,Rangpur
+1183,Sabbir,paper ream a4,2,shipped,2026-11-07,Mymensingh
+1184,Mim,webcam,5,delivered,2026-07-23,Khulna
+1185,Tanvir,file folder,1,shipped,2026-11-26,Mymensingh
+1186,Rahim,printer,3,processing,2026-08-01,Sylhet
+1187,Nayeem,bluetooth speaker,1,processing,2026-09-13,Chattogram
+1188,Tithi,ball pen,1,shipped,2026-07-01,Sylhet
+1189,Zahid,selfie stick,3,delivered,2026-10-09,Khulna
+1190,Tithi,blender,2,shipped,2026-08-02,Mymensingh
+1191,Tanvir,file folder,2,delivered,2026-11-01,Gazipur
+1192,Ritu,ssd 512gb,1,delivered,2026-08-10,Rangpur
+1193,Zahid,pen drive 32gb,5,shipped,2026-08-08,Dhaka
+1194,Rony,notebook,1,processing,2026-10-27,Mymensingh
+1195,Mim,iron,2,shipped,2026-08-28,Barishal
+1196,Sharmin,file folder,2,shipped,2026-09-25,Barishal
+1197,Anika,external hdd,1,processing,2026-09-07,Rajshahi
+1198,Hasan,office chair,1,delivered,2026-09-30,Rangpur
+1199,Shakil,backpack,5,pending,2026-07-09,Mymensingh
+1200,Tanvir,desktop pc,2,processing,2026-08-24,Chattogram
+1201,Nusrat,power bank,2,shipped,2026-06-04,Sylhet
+1202,Kamal,blender,3,delivered,2026-06-20,Mymensingh
+1203,Imran,water bottle,1,processing,2026-11-25,Rangpur
+1204,Salma,keyboard cover,5,delivered,2026-11-20,Gazipur
+1205,Rafi,backpack,3,cancelled,2026-10-03,Gazipur
+1206,Fahim,desktop pc,1,delivered,2026-11-09,Khulna
+1207,Rony,ball pen,1,shipped,2026-06-26,Chattogram
+1208,Mitu,power bank,3,delivered,2026-06-08,Dhaka
+1209,Masud,laptop stand,1,delivered,2026-08-31,Barishal
+1210,Tanvir,marker set,1,processing,2026-09-14,Cumilla
+1211,Masud,hair dryer,1,delivered,2026-07-15,Chattogram
+1212,Kamal,laptop bag,2,processing,2026-11-22,Rajshahi
+1213,Zahid,selfie stick,2,delivered,2026-07-30,Mymensingh
+1214,Imran,webcam,2,delivered,2026-11-18,Dhaka
+1215,Mim,lunch box,1,pending,2026-10-18,Sylhet
+1216,Mim,led bulb,1,processing,2026-08-16,Rangpur
+1217,Imran,monitor,2,delivered,2026-07-21,Rangpur
+1218,Nusrat,extension cord,1,shipped,2026-10-25,Barishal
+1219,Jannat,screen protector,3,delivered,2026-06-06,Rangpur
+1220,Rahim,sd card 64gb,2,pending,2026-06-13,Cumilla
+1221,Arif,ssd 512gb,5,delivered,2026-07-29,Cumilla
+1222,Shuvo,lunch box,1,pending,2026-07-19,Cumilla
+1223,Shakil,usb cable,5,cancelled,2026-11-16,Sylhet
+1224,Nusrat,webcam,3,pending,2026-06-11,Khulna
+1225,Mim,water bottle,1,processing,2026-09-02,Sylhet
+1226,Zahid,phone case,1,delivered,2026-09-15,Sylhet
+1227,Tanvir,external hdd,5,processing,2026-09-02,Gazipur
+1228,Zahid,rice cooker,1,delivered,2026-08-05,Mymensingh
+1229,Jannat,lunch box,3,delivered,2026-06-30,Mymensingh
+1230,Tanvir,led bulb,5,delivered,2026-11-21,Rangpur
+1231,Nayeem,lunch box,1,delivered,2026-09-10,Dhaka
+1232,Nayeem,usb cable,1,shipped,2026-09-03,Khulna
+1233,Tania,standing desk,5,pending,2026-09-04,Chattogram
+1234,Farhana,hair dryer,2,delivered,2026-11-06,Gazipur
+1235,Zahid,laptop stand,2,delivered,2026-11-13,Chattogram
+1236,Tithi,webcam,2,pending,2026-08-17,Rangpur
+1237,Tanvir,printer,1,delivered,2026-08-17,Mymensingh
+1238,Nusrat,printer,1,processing,2026-07-05,Rangpur
+1239,Shuvo,sim tray,3,cancelled,2026-11-26,Gazipur
+1240,Rima,blender,3,cancelled,2026-07-10,Rangpur
+1241,Nusrat,keyboard cover,5,shipped,2026-11-05,Rangpur
+1242,Karim,sd card 64gb,3,shipped,2026-07-26,Mymensingh
+1243,Farhana,power bank,5,shipped,2026-06-26,Barishal
+1244,Ritu,cable organizer,3,shipped,2026-06-16,Rangpur
+1245,Sabbir,sd card 64gb,1,shipped,2026-06-24,Rajshahi
+1246,Lamia,keyboard cover,2,delivered,2026-06-13,Barishal
+1247,Tanvir,stapler,5,processing,2026-07-23,Chattogram
+1248,Nayeem,table fan,1,processing,2026-07-26,Rajshahi
+1249,Sharmin,pen drive 32gb,1,processing,2026-06-01,Khulna
+1250,Tanvir,iron,2,delivered,2026-07-15,Chattogram
+1251,Kamal,tablet,1,delivered,2026-06-04,Barishal
+1252,Masud,water bottle,1,processing,2026-08-22,Dhaka
+1253,Imran,smartphone,1,delivered,2026-09-16,Gazipur
+1254,Rony,printer,1,shipped,2026-09-23,Barishal
+1255,Rima,rice cooker,1,shipped,2026-10-07,Rajshahi
+1256,Karim,laptop bag,3,pending,2026-10-12,Khulna
+1257,Lamia,sim tray,1,delivered,2026-10-01,Rangpur
+1258,Shakil,marker set,1,shipped,2026-09-22,Chattogram
+1259,Rafi,phone case,2,delivered,2026-06-17,Sylhet
+1260,Fahim,sd card 64gb,3,processing,2026-10-19,Barishal
+1261,Fahim,fax machine,2,delivered,2026-09-25,Gazipur
+1262,Hasan,headphones,1,pending,2026-06-30,Gazipur
+1263,Kamal,mouse pad,1,shipped,2026-09-24,Rajshahi
+1264,Rafi,blender,5,shipped,2026-09-11,Rangpur
+1265,Nusrat,mouse pad,1,shipped,2026-08-20,Khulna
+1266,Tanvir,earbuds,3,shipped,2026-06-18,Chattogram
+1267,Salma,phone case,2,delivered,2026-09-04,Sylhet
+1268,Karim,file folder,2,processing,2026-10-22,Barishal
+1269,Nusrat,tablet,2,shipped,2026-11-18,Rangpur
+1270,Karim,mouse pad,1,processing,2026-08-19,Barishal
+1271,Rima,whiteboard,2,delivered,2026-07-10,Mymensingh
+1272,Kamal,ball pen,1,delivered,2026-10-21,Barishal
+1273,Sharmin,printer,1,processing,2026-07-28,Rangpur
+1274,Sharmin,file folder,5,processing,2026-11-05,Gazipur
+1275,Fahim,usb hub,3,pending,2026-08-08,Dhaka
+1276,Imran,smartphone,3,returned,2026-08-19,Barishal
+1277,Rahim,desk lamp,1,delivered,2026-10-23,Rangpur
+1278,Tanvir,led bulb,3,pending,2026-06-08,Chattogram
+1279,Sumaiya,ssd 512gb,1,shipped,2026-09-16,Mymensingh
+1280,Mitu,pen drive 32gb,1,delivered,2026-08-23,Cumilla
+1281,Salma,headphones,1,delivered,2026-07-11,Cumilla
+1282,Shakil,paper ream a4,1,delivered,2026-09-22,Rangpur
+1283,Fahim,selfie stick,2,shipped,2026-08-09,Rajshahi
+1284,Sumaiya,table fan,1,delivered,2026-09-19,Chattogram
+1285,Shakil,notebook,3,processing,2026-10-03,Gazipur
+1286,Jannat,tablet,1,delivered,2026-09-10,Cumilla
+1287,Rahim,paper ream a4,1,delivered,2026-07-25,Sylhet
+1288,Imran,table fan,1,delivered,2026-07-01,Dhaka
+1289,Rony,selfie stick,2,delivered,2026-07-04,Rangpur
+1290,Anika,cable organizer,1,shipped,2026-10-22,Barishal
+1291,Tania,led bulb,5,cancelled,2026-06-11,Rangpur
+1292,Mim,usb hub,1,delivered,2026-10-26,Rangpur
+1293,Tania,screen protector,3,pending,2026-09-15,Khulna
+1294,Tania,printer,1,delivered,2026-07-14,Cumilla
+1295,Tithi,sim tray,3,shipped,2026-06-23,Rangpur
+1296,Farhana,whiteboard,2,processing,2026-09-11,Gazipur
+1297,Tania,phone case,5,delivered,2026-08-26,Rajshahi
+1298,Sharmin,pen drive 32gb,1,delivered,2026-10-09,Chattogram
+1299,Sumaiya,router,1,returned,2026-08-29,Barishal
+1300,Tithi,mouse pad,3,delivered,2026-07-31,Chattogram
+1301,Imran,iron,1,delivered,2026-11-02,Sylhet
+1302,Sharmin,table fan,3,delivered,2026-07-16,Mymensingh
+1303,Sharmin,sim tray,2,returned,2026-10-27,Mymensingh
+1304,Zahid,hair dryer,2,pending,2026-11-10,Cumilla
+1305,Kamal,laptop stand,3,delivered,2026-07-09,Mymensingh
+1306,Arif,led bulb,2,pending,2026-08-17,Khulna
+1307,Karim,standing desk,1,shipped,2026-06-19,Khulna
+1308,Mim,sim tray,1,delivered,2026-09-03,Khulna
+1309,Lamia,led bulb,5,delivered,2026-11-05,Cumilla
+1310,Tania,rice cooker,2,processing,2026-10-20,Dhaka
+1311,Zahid,power bank,5,processing,2026-11-14,Rajshahi
+1312,Fahim,laptop stand,2,shipped,2026-07-09,Dhaka
+1313,Nusrat,power bank,5,delivered,2026-06-22,Gazipur
+1314,Mitu,keyboard cover,1,delivered,2026-09-21,Mymensingh
+1315,Sumaiya,router,2,delivered,2026-09-02,Barishal
+1316,Tania,notebook,2,returned,2026-08-26,Cumilla
+1317,Masud,paper ream a4,3,pending,2026-08-25,Chattogram
+1318,Nusrat,pen drive 32gb,2,pending,2026-09-07,Khulna
+1319,Rony,usb cable,5,pending,2026-11-02,Sylhet
+1320,Salma,pen drive 32gb,2,pending,2026-07-07,Barishal
+1321,Lamia,bluetooth speaker,3,pending,2026-09-09,Sylhet
+1322,Anika,headphones,1,delivered,2026-10-22,Rangpur
+1323,Masud,keyboard cover,1,delivered,2026-11-19,Gazipur
+1324,Lamia,phone case,3,shipped,2026-10-09,Barishal
+1325,Shuvo,usb hub,1,delivered,2026-07-25,Barishal
+1326,Arif,office chair,1,delivered,2026-07-06,Sylhet
+1327,Jannat,led bulb,5,delivered,2026-10-08,Gazipur
+1328,Ritu,ssd 512gb,2,delivered,2026-11-17,Barishal
+1329,Fahim,office chair,1,processing,2026-09-05,Sylhet
+1330,Mitu,keyboard,5,pending,2026-11-07,Sylhet
+1331,Mim,mouse pad,1,shipped,2026-09-02,Rajshahi
+1332,Fahim,power bank,1,cancelled,2026-09-23,Rajshahi
+1333,Farhana,cable organizer,1,shipped,2026-07-20,Barishal
+1334,Rima,dvd player,2,shipped,2026-08-12,Rangpur
+1335,Sumaiya,rice cooker,2,delivered,2026-07-22,Cumilla
+1336,Kamal,laptop,1,delivered,2026-11-12,Mymensingh
+1337,Nayeem,earbuds,1,cancelled,2026-10-11,Chattogram
+1338,Salma,notebook,5,delivered,2026-08-09,Mymensingh
+1339,Tanvir,rice cooker,5,shipped,2026-06-24,Rajshahi
+1340,Mim,charger,1,delivered,2026-09-15,Dhaka
+1341,Sumaiya,smartwatch,1,delivered,2026-09-07,Chattogram
+1342,Farhana,earbuds,1,delivered,2026-06-26,Barishal
+1343,Tanvir,water bottle,1,delivered,2026-08-13,Mymensingh
+1344,Tithi,monitor,1,returned,2026-11-28,Mymensingh
+1345,Fahim,power bank,1,delivered,2026-06-05,Khulna
+1346,Tithi,electric kettle,1,processing,2026-11-03,Gazipur
+1347,Nusrat,marker set,5,delivered,2026-07-31,Khulna
+1348,Karim,printer,1,shipped,2026-11-11,Cumilla
+1349,Salma,sim tray,1,shipped,2026-10-31,Gazipur
+1350,Lamia,usb hub,2,processing,2026-08-01,Sylhet
+1351,Hasan,notebook,1,processing,2026-08-30,Rajshahi
+1352,Hasan,screen protector,1,pending,2026-11-19,Chattogram
+1353,Shuvo,router,1,processing,2026-10-18,Gazipur
+1354,Sumaiya,water bottle,2,delivered,2026-09-08,Mymensingh
+1355,Lamia,desktop pc,2,shipped,2026-08-04,Dhaka
+1356,Masud,desk lamp,1,delivered,2026-08-01,Chattogram
+1357,Rima,office chair,3,cancelled,2026-08-25,Sylhet
+1358,Shuvo,desktop pc,2,delivered,2026-11-12,Sylhet
+1359,Shakil,office chair,2,pending,2026-10-01,Sylhet
+1360,Tanvir,lunch box,1,cancelled,2026-09-26,Dhaka
+1361,Sabbir,notebook,1,delivered,2026-06-11,Barishal
+1362,Sumaiya,bluetooth speaker,2,processing,2026-09-30,Khulna
+1363,Sharmin,desktop pc,3,delivered,2026-08-13,Barishal
+1364,Karim,office chair,5,pending,2026-08-24,Khulna
+1365,Masud,printer,1,shipped,2026-09-11,Mymensingh
+1366,Rafi,backpack,1,shipped,2026-11-25,Mymensingh
+1367,Zahid,earbuds,5,processing,2026-08-08,Chattogram
+1368,Hasan,mouse pad,1,shipped,2026-11-02,Sylhet
+1369,Jannat,cable organizer,1,delivered,2026-06-21,Barishal
+1370,Jannat,tablet,1,shipped,2026-11-02,Rangpur
+1371,Anika,keyboard,2,delivered,2026-09-23,Dhaka
+1372,Kamal,mouse pad,1,processing,2026-09-20,Khulna
+1373,Masud,webcam,1,delivered,2026-11-19,Rangpur
+1374,Sumaiya,earbuds,5,cancelled,2026-11-21,Sylhet
+1375,Tanvir,usb hub,5,processing,2026-11-21,Mymensingh
+1376,Tanvir,desktop pc,1,delivered,2026-11-13,Barishal
+1377,Tania,earbuds,2,delivered,2026-11-02,Sylhet
+1378,Mim,hair dryer,1,shipped,2026-09-22,Chattogram
+1379,Tanvir,screen protector,2,shipped,2026-09-10,Barishal
+1380,Imran,keyboard cover,1,delivered,2026-06-07,Sylhet
+1381,Sumaiya,selfie stick,2,processing,2026-07-01,Khulna
+1382,Imran,office chair,3,shipped,2026-07-25,Cumilla
+1383,Anika,notebook,2,delivered,2026-07-02,Sylhet
+1384,Mim,led bulb,1,cancelled,2026-09-22,Chattogram
+1385,Shakil,lunch box,5,delivered,2026-11-18,Barishal
+1386,Salma,mouse,2,processing,2026-08-14,Khulna
+1387,Anika,keyboard,3,pending,2026-11-11,Sylhet
+1388,Shuvo,water bottle,2,delivered,2026-07-02,Rajshahi
+1389,Tanvir,water bottle,1,shipped,2026-06-07,Barishal
+1390,Rima,file folder,1,shipped,2026-10-20,Sylhet
+1391,Ritu,laptop bag,1,delivered,2026-08-19,Rangpur
+1392,Rony,mouse,2,processing,2026-09-14,Rangpur
+1393,Rima,charger,1,delivered,2026-08-21,Chattogram
+1394,Mim,power bank,3,processing,2026-08-28,Sylhet
+1395,Nayeem,office chair,3,processing,2026-07-17,Sylhet
+1396,Sumaiya,marker set,5,delivered,2026-07-02,Gazipur
+1397,Jannat,iron,1,delivered,2026-08-22,Rajshahi
+1398,Sumaiya,desk lamp,1,delivered,2026-08-04,Rajshahi
+1399,Nayeem,webcam,1,delivered,2026-11-08,Khulna
+1400,Nayeem,laptop bag,1,shipped,2026-11-12,Sylhet
+1401,Rima,standing desk,1,delivered,2026-11-16,Cumilla
+1402,Ritu,mouse pad,2,delivered,2026-10-23,Dhaka
+1403,Kamal,charger,1,delivered,2026-06-12,Cumilla
+1404,Lamia,usb cable,1,returned,2026-10-25,Rangpur
+1405,Lamia,laptop bag,1,shipped,2026-11-08,Gazipur
+1406,Lamia,notebook,1,shipped,2026-08-02,Rangpur
+1407,Mim,bluetooth speaker,1,pending,2026-06-16,Sylhet
+1408,Hasan,power bank,2,shipped,2026-07-23,Barishal
+1409,Tanvir,headphones,1,cancelled,2026-08-21,Barishal
+1410,Tanvir,smartwatch,5,shipped,2026-10-10,Gazipur
+1411,Rafi,whiteboard,1,shipped,2026-07-02,Khulna
+1412,Farhana,power bank,1,delivered,2026-06-13,Khulna
+1413,Kamal,backpack,2,shipped,2026-08-03,Sylhet
+1414,Rafi,charger,2,cancelled,2026-08-20,Rajshahi
+1415,Mitu,table fan,2,processing,2026-09-28,Mymensingh
+1416,Arif,bluetooth speaker,1,delivered,2026-09-09,Gazipur
+1417,Farhana,sim tray,1,processing,2026-08-30,Dhaka
+1418,Jannat,paper ream a4,2,processing,2026-11-15,Mymensingh
+1419,Nayeem,notebook,1,delivered,2026-09-19,Sylhet
+1420,Rony,usb cable,1,returned,2026-09-12,Barishal
+1421,Tania,desktop pc,1,processing,2026-10-22,Rajshahi
+1422,Nayeem,earbuds,1,delivered,2026-09-07,Gazipur
+1423,Sharmin,power bank,2,delivered,2026-11-07,Cumilla
+1424,Tanvir,printer,1,shipped,2026-09-04,Barishal
+1425,Shuvo,file folder,5,delivered,2026-07-21,Cumilla
+1426,Tania,rice cooker,2,delivered,2026-06-12,Dhaka
+1427,Anika,laptop,1,shipped,2026-10-11,Mymensingh
+1428,Fahim,iron,2,delivered,2026-08-23,Cumilla
+1429,Mitu,laptop stand,2,processing,2026-08-16,Cumilla
+1430,Sumaiya,pen drive 32gb,5,processing,2026-10-15,Mymensingh
+1431,Rima,mouse,1,shipped,2026-06-05,Barishal
+1432,Shakil,pen drive 32gb,1,shipped,2026-10-28,Khulna
+1433,Ritu,water bottle,3,pending,2026-11-09,Dhaka
+1434,Arif,headphones,1,pending,2026-10-27,Cumilla
+1435,Rony,ball pen,1,processing,2026-10-01,Sylhet
+1436,Lamia,router,3,processing,2026-09-06,Sylhet
+1437,Shakil,charger,1,delivered,2026-10-25,Chattogram
+1438,Rahim,external hdd,2,delivered,2026-09-16,Sylhet
+1439,Anika,blender,1,shipped,2026-10-07,Cumilla
+1440,Kamal,extension cord,5,cancelled,2026-06-16,Sylhet
+1441,Sabbir,router,2,delivered,2026-11-17,Mymensingh
+1442,Tania,router,1,delivered,2026-09-26,Gazipur
+1443,Nayeem,pen drive 32gb,1,pending,2026-11-22,Khulna
+1444,Arif,laptop bag,1,delivered,2026-08-11,Gazipur
+1445,Farhana,bluetooth speaker,1,returned,2026-08-13,Rajshahi
+1446,Anika,monitor,2,delivered,2026-10-01,Barishal
+1447,Zahid,file folder,5,cancelled,2026-08-10,Khulna
+1448,Rima,printer,3,processing,2026-09-06,Rangpur
+1449,Shuvo,charger,5,delivered,2026-08-14,Dhaka
+1450,Anika,notebook,1,delivered,2026-09-22,Khulna
+1451,Arif,ssd 512gb,1,delivered,2026-10-16,Khulna
+1452,Anika,file folder,1,delivered,2026-06-28,Cumilla
+1453,Rima,ssd 512gb,1,delivered,2026-06-13,Gazipur
+1454,Lamia,ball pen,1,delivered,2026-06-26,Rangpur
+1455,Anika,pen drive 32gb,2,delivered,2026-11-22,Sylhet
+1456,Nayeem,hdmi cable,1,shipped,2026-11-15,Mymensingh
+1457,Lamia,extension cord,1,cancelled,2026-08-13,Barishal
+1458,Lamia,notebook,1,returned,2026-06-23,Cumilla
+1459,Nayeem,ball pen,3,cancelled,2026-06-10,Sylhet
+1460,Ritu,blender,5,delivered,2026-06-10,Rangpur
+1461,Arif,water bottle,1,cancelled,2026-08-14,Dhaka
+1462,Jannat,hdmi cable,2,processing,2026-06-28,Barishal
+1463,Mim,notebook,3,processing,2026-10-13,Mymensingh
+1464,Kamal,laptop,2,shipped,2026-08-09,Rajshahi
+1465,Nusrat,lunch box,1,delivered,2026-09-26,Khulna
+1466,Mitu,mouse,1,cancelled,2026-08-26,Khulna
+1467,Shakil,screen protector,5,delivered,2026-07-15,Cumilla
+1468,Ritu,webcam,2,shipped,2026-10-10,Barishal
+1469,Tania,phone case,3,delivered,2026-07-18,Sylhet
+1470,Rafi,extension cord,1,delivered,2026-08-06,Rangpur
+1471,Mim,stapler,5,delivered,2026-08-24,Khulna
+1472,Rony,standing desk,2,delivered,2026-08-06,Barishal
+1473,Farhana,monitor,1,pending,2026-07-01,Mymensingh
+1474,Mitu,bluetooth speaker,2,pending,2026-10-07,Khulna
+1475,Nusrat,monitor,3,delivered,2026-09-03,Cumilla
+1476,Farhana,ball pen,1,shipped,2026-07-10,Mymensingh
+1477,Fahim,ssd 512gb,1,shipped,2026-11-27,Gazipur
+1478,Sharmin,extension cord,2,pending,2026-07-26,Rajshahi
+1479,Sharmin,hair dryer,2,delivered,2026-10-13,Mymensingh
+1480,Anika,router,1,delivered,2026-10-23,Chattogram
+1481,Tithi,paper ream a4,2,shipped,2026-07-22,Cumilla
+1482,Tanvir,fax machine,1,delivered,2026-10-12,Mymensingh
+1483,Shakil,printer,1,cancelled,2026-10-28,Mymensingh
+1484,Ritu,phone case,2,shipped,2026-06-15,Mymensingh
+1485,Sumaiya,laptop,2,shipped,2026-10-23,Dhaka
+1486,Mim,file folder,3,delivered,2026-06-06,Rangpur
+1487,Tithi,usb cable,1,cancelled,2026-07-26,Cumilla
+1488,Karim,led bulb,2,delivered,2026-11-27,Chattogram
+1489,Karim,cable organizer,1,shipped,2026-06-09,Khulna
+1490,Mitu,blender,5,delivered,2026-11-12,Rangpur
+1491,Ritu,earbuds,2,shipped,2026-09-05,Rangpur
+1492,Shakil,phone case,3,processing,2026-07-05,Barishal
+1493,Mitu,printer,2,shipped,2026-10-14,Sylhet
+1494,Farhana,mouse pad,5,delivered,2026-06-06,Khulna
+1495,Shakil,sim tray,3,processing,2026-09-17,Gazipur
+1496,Tithi,backpack,1,delivered,2026-09-26,Barishal
+1497,Imran,iron,1,cancelled,2026-06-29,Dhaka
+1498,Shakil,lunch box,2,processing,2026-06-05,Rajshahi
+1499,Salma,electric kettle,1,processing,2026-06-09,Mymensingh
+1500,Shakil,headphones,3,delivered,2026-08-02,Dhaka
